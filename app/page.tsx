@@ -20,7 +20,7 @@ export default function Home() {
   <div className="relative w-300 h-300">
 
     <img
-      src="/assets/seu.png"
+      src="/assets/eu.png"
       alt="Minha foto"
       className="w-full h-full object-cover"
     />
