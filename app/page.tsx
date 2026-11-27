@@ -12,7 +12,7 @@ const icon = "w-7 h-7 fill-gray-300 hover:fill-white hover:scale-110 transition"
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-black text-white scroll-smooth">
+    <main className="min-h-screen bg-gradient-to-br from-black via-zinc-900 to-indigo-950 text-white scroll-smooth">
       {}
       <header className="sticky top-0 z-50 bg-black/70 backdrop-blur-md border-b border-white/10">
         <div className="flex justify-between items-center px-8 py-3">
@@ -28,7 +28,7 @@ export default function Home() {
       {}
       <section
         id="home"
-        className="min-h-[calc(100vh-56px)] grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] items-center gap-8 px-8 py-10 max-w-7xl mx-auto"
+        className="min-h-[calc(100vh-56px)] grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] items-center gap-8 px-8 py-10 max-w-[1400px] mx-auto"
       >
         <div className={`${glass} lg:justify-self-end max-w-xs`}>
           <h1 className="font-bold text-3xl">Mário Eduardo</h1>
@@ -36,7 +36,7 @@ export default function Home() {
           <p className="text-sm text-gray-300 mt-2">JS, REACT, NEXT.JS</p>
         </div>
 
-        <div className="relative w-[380px] h-[480px] sm:w-[340px] sm:h-[460px] mx-auto">
+        <div className="relative w-[320px] h-[420px] sm:w-[440px] sm:h-[580px] mx-auto">
           <Image
             src="/assets/eu.png"
             alt="Minha foto"
