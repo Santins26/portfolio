@@ -8,9 +8,9 @@ export default function Home() {
         <h1 className="font-black text-xl">Desenvolvedor</h1>
 
         <nav className="flex gap-4">
-          <button className="hover:text-gray-600 cursor-pointer">Home</button>
-          <button className="hover:text-gray-600 cursor-pointer">About</button>
-          <button className="hover:text-gray-600 cursor-pointer">Portfólio</button>
+          <button className="text-white hover:text-gray-600 cursor-pointer">Home</button>
+          <button className="text-white hover:text-gray-600 cursor-pointer">About</button>
+          <button className="text-white hover:text-gray-600 cursor-pointer">Portfólio</button>
         </nav>
       </div>
 
