@@ -36,7 +36,7 @@ export default function Home() {
           <p className="text-sm text-gray-300 mt-2">JS, REACT, NEXT.JS</p>
         </div>
 
-        <div className="relative w-[280px] h-[380px] sm:w-[340px] sm:h-[460px] mx-auto">
+        <div className="relative w-[380px] h-[480px] sm:w-[340px] sm:h-[460px] mx-auto">
           <Image
             src="/assets/eu.png"
             alt="Minha foto"
