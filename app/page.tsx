@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-// Troque pelos seus links reais
+
 const PROJECTS_URL = "https://github.com/seu-usuario?tab=repositories";
 const FACEBOOK_URL = "https://facebook.com/seu-usuario";
 const INSTAGRAM_URL = "https://instagram.com/seu-usuario";
@@ -13,7 +13,7 @@ const icon = "w-7 h-7 fill-gray-300 hover:fill-white hover:scale-110 transition"
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white scroll-smooth">
-      {/* Navbar */}
+      {}
       <header className="sticky top-0 z-50 bg-black/70 backdrop-blur-md border-b border-white/10">
         <div className="flex justify-between items-center px-8 py-3">
           <a href="#home" className="font-black text-xl">Desenvolvedor</a>
@@ -25,7 +25,7 @@ export default function Home() {
         </div>
       </header>
 
-      {/* Home */}
+      {}
       <section
         id="home"
         className="min-h-[calc(100vh-56px)] grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] items-center gap-8 px-8 py-10 max-w-7xl mx-auto"
@@ -89,7 +89,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* About */}
+      {}
       <section id="about" className="max-w-3xl mx-auto px-8 py-20 scroll-mt-16">
         <div className={glass}>
           <h2 className="font-bold text-3xl mb-4">Sobre mim</h2>
@@ -102,21 +102,21 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Portfólio */}
+      {}
       <section id="portfolio" className="max-w-5xl mx-auto px-8 py-20 scroll-mt-16">
         <h2 className="font-bold text-3xl mb-8">Portfólio</h2>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          <a href="https://github.com/seu-usuario/projeto-1" target="_blank" rel="noopener noreferrer" className={`${glass} hover:bg-white/20 transition-colors`}>
-            <h3 className="font-bold text-xl mb-2">Projeto 1 ↗</h3>
-            <p className="text-sm text-gray-300">Descrição curta do projeto.</p>
+          <a href="https://github.com/Santins26/gym-notes-react" target="_blank" rel="noopener noreferrer" className={`${glass} hover:bg-white/20 transition-colors`}>
+            <h3 className="font-bold text-xl mb-2">Gym-Notes↗</h3>
+            <p className="text-sm text-gray-300">Projeto de app de academia.</p>
           </a>
-          <a href="https://github.com/seu-usuario/projeto-2" target="_blank" rel="noopener noreferrer" className={`${glass} hover:bg-white/20 transition-colors`}>
-            <h3 className="font-bold text-xl mb-2">Projeto 2 ↗</h3>
-            <p className="text-sm text-gray-300">Descrição curta do projeto.</p>
+          <a href="https://github.com/Santins26/magneticnote" target="_blank" rel="noopener noreferrer" className={`${glass} hover:bg-white/20 transition-colors`}>
+            <h3 className="font-bold text-xl mb-2">Magneticnote↗</h3>
+            <p className="text-sm text-gray-300">Projeto de carrosel de filmes.</p>
           </a>
-          <a href="https://github.com/seu-usuario/projeto-3" target="_blank" rel="noopener noreferrer" className={`${glass} hover:bg-white/20 transition-colors`}>
-            <h3 className="font-bold text-xl mb-2">Projeto 3 ↗</h3>
-            <p className="text-sm text-gray-300">Descrição curta do projeto.</p>
+          <a href="https://github.com/Santins26/Ketsui" target="_blank" rel="noopener noreferrer" className={`${glass} hover:bg-white/20 transition-colors`}>
+            <h3 className="font-bold text-xl mb-2">Ketsui ↗</h3>
+            <p className="text-sm text-gray-300">Projeto de manga reader.</p>
           </a>
         </div>
       </section>
